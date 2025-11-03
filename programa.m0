@@ -1,0 +1,13 @@
+// Prueba Mini-0
+int main() {
+    int a = 15;
+    int b = 0x0f;   // hexadecimal
+    float x = 3.14;
+    string s = "Hola\nMundo";
+    if (a > b && x <= 10.0) {
+        print("ok");
+    } else {
+        print("error");
+    }
+    @noReconocido
+}
